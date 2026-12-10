@@ -5,9 +5,18 @@ from scipy.io import wavfile
 from dsp import SR, ns, tt, rng, lp, hp, bp, modal, fades, place, pan, phase, colored, smooth_noise
 from sfx_gen import whoosh, clink, rattle, creak, bubbles, bird_chirps, breeze, stroll_step, WOOD, SMALLMETAL
 
+import json
 DUR = 47.8
+WARP = json.load(open(sys.argv[2])) if len(sys.argv) > 2 else None  # story seconds -> new-voice seconds
+if WARP:
+    DUR = 44.2
 r = rng(807)
-buf = np.zeros((2, ns(DUR) + SR))
+buf = np.zeros((2, ns(48.0) + SR))
+_place = place
+def place(b, x, t, gain=1.0):
+    if WARP:
+        t = float(np.interp(t, WARP["y"], WARP["x"], left=t, right=WARP["x"][-1] + (t - WARP["y"][-1])))
+    return _place(b, x, t, gain)
 
 
 def bell(f0, dur=2.6, tau=0.9):
