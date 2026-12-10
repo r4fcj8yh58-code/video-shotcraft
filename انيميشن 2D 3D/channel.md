@@ -7,7 +7,7 @@
 - Cast: story characters (per story)
 - Host design: none, characters change per story. Style for the clock story: option 6 «مخطوطة قديمة» (clock-story/cast_options_2.png)
 - Default look preset: warm day (نهار دافي)
-- Music: (ask later)
-- Captions: (ask later)
-- Voice tool + voice name + settings: (ask later)
+- Music: مؤثرات بس (بدون موسيقى)
+- Captions: إيه، كابشن كلمة كلمة
+- Voice tool + voice name + settings: ElevenLabs, Abdulaziz Alzahrani (gsVllkACctYUXripwcx4), eleven_v3
 - Videos made (title → date): ساعة هارون الرشيد → in progress (2026-12-10)
