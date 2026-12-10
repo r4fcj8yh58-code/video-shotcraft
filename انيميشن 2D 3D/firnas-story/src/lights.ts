@@ -15,11 +15,11 @@ export type LightPreset = {
 export const LIGHTS: Record<"day" | "golden" | "night", LightPreset> = {
   day: {
     az: 75, el: 48,
-    lit: [1.58, 1.5, 1.33], shade: [0.3, 0.29, 0.36], lift: [0.05, 0.06, 0.11], lambert: 0.35, sideK: 0.84, term: 0.2,
-    charTint: [1.0, 0.94, 0.92], charShade: 0.86, charGrad: 0.07, bodyGrad: 0.2, sideTint: [0.92, 0.90, 0.96],
+    lit: [1.64, 1.46, 1.14], shade: [0.34, 0.28, 0.3], lift: [0.05, 0.06, 0.11], lambert: 0.35, sideK: 0.84, term: 0.2,
+    charTint: [1.0, 0.92, 0.84], charShade: 0.86, charGrad: 0.07, bodyGrad: 0.2, sideTint: [0.92, 0.90, 0.96],
     blob: [0.62, 0.58, 0.58], actorShadow: false,
-    top: "#3e7fd2", hor: "#b8d0ec", skyCurve: [0.0, 0.5, 0.6], fog: "#b8d0ec", fogNear: 25, fogFar: 300, sunDisc: "#000000",
-    sunCol: "#fff3e0", sunI: 2.8, sky: "#dcecff", ground: "#b49a78", hemiI: 0.55,
+    top: "#7fa4cf", hor: "#f4d6ae", skyCurve: [0.0, 0.5, 0.6], fog: "#eed3b0", fogNear: 25, fogFar: 300, sunDisc: "#000000",
+    sunCol: "#ffe0b0", sunI: 2.8, sky: "#f3e2cc", ground: "#b48a5e", hemiI: 0.55,
     bias: -0.00025, normalBias: 0.015,
   },
   golden: {
@@ -54,11 +54,11 @@ export type WorldLook = {
 export const LOOK: Record<"day" | "golden" | "night", WorldLook> = {
   day: {
     // depth.md 2.2: horizon #9fb6e6 just above the skyline, upper sky #5e93d9 at ~20 deg (grade: frame top #5997e2)
-    sky: { c: ["#b8d0ec", "#9cbfea", "#6a9fe0", "#4f8cdb", "#3373cc"], e: [0, 3, 8, 16, 40] },
+    sky: { c: ["#f6d8ae", "#efcfa8", "#d9c6b4", "#a9bdd4", "#7fa4cf"], e: [0, 3, 8, 16, 40] },
     water: { near: "#22a7b6", mid: "#167fb2", far: "#1a5596", crest: "#7ddfe8", trough: "#0e4a80", glint: "#ffffff", shade: [0.5, 0.56, 0.72] },
-    cloud: { lit: "#fbf8f1", mid: "#e1e5f3", shade: "#c3cbe9" },
-    bounce: [0, 0, 0],
-    sat: 1.08,
+    cloud: { lit: "#fff3e0", mid: "#f3dcc6", shade: "#d9bfb6" },
+    bounce: [0.03, 0.015, 0],
+    sat: 1.0,
   },
   golden: {
     // sunset, not dusk: #ffd08a horizon, peach/orange through ~10 deg, warm rose at 20, muted warm mauve only near the top
