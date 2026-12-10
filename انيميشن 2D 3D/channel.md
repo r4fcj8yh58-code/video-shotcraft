@@ -10,4 +10,4 @@
 - Music: مؤثرات بس (بدون موسيقى)
 - Captions: إيه، كابشن كلمة كلمة
 - Voice tool + voice name + settings: ElevenLabs, Abdulaziz Alzahrani (gsVllkACctYUXripwcx4), eleven_v3
-- Videos made (title → date): ساعة هارون الرشيد → in progress (2026-12-10)
+- Videos made (title → date): ساعة هارون الرشيد → done (2026-12-10), clock-story/clock_short.mp4
