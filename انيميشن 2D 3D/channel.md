@@ -1,0 +1,13 @@
+# My channel profile (filled by the Sa3ed Shorts 3D skill)
+
+- Channel name: (not set yet)
+- Language / dialect: Arabic, light white dialect
+- Niche + angle: تاريخ غريب
+- Default length: 30–45 s
+- Cast: story characters (per story)
+- Host design: none, characters change per story. Style for the clock story: option 6 «مخطوطة قديمة» (clock-story/cast_options_2.png)
+- Default look preset: warm day (نهار دافي)
+- Music: (ask later)
+- Captions: (ask later)
+- Voice tool + voice name + settings: (ask later)
+- Videos made (title → date): ساعة هارون الرشيد → in progress (2026-12-10)
